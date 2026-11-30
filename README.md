@@ -64,7 +64,10 @@
 Each skill directory is **100% self-contained** (no dependency on the rest of this repository) and can be used independently or chained end-to-end:
 
 ```bash
-# Copy both skills into your agent's skills directory (Claude Code / Codex / Antigravity)
+# Option 1 (recommended): One-line install via skills.sh (auto-detects Claude Code / Codex / Antigravity / Cursor)
+npx skills add WTHH031230/VASP
+
+# Option 2: Manual copy into your agent's skills directory
 cp -r skills/vasp-* ~/.claude/skills/   # or ~/.codex/skills/ or ~/.gemini/config/skills/
 
 # Install skill runtime dependencies once
