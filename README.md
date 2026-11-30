@@ -33,6 +33,13 @@
 
 ---
 
+## News 🔥🔥🔥
+
+- **[2026-11-30]** `paper` [**VASP is on arXiv (2611.36048)**](https://arxiv.org/abs/2611.36048) & [**Hugging Face Daily Papers**](https://huggingface.co/papers/2611.36048) — read the full paper, watch the launch film on HF Papers, or check out our Chinese walkthrough on [**Zhihu**](https://zhuanlan.zhihu.com/p/2110821794970182662).
+- **[2026-11-27]** `release` [**Interactive Project Page**](https://wthh031230.github.io/VASP/) & [**38s Launch Film**](https://wthh031230.github.io/VASP/#promo-video) are live — explore 6 multi-conference portrait & landscape posters with a live 2.5× optical loupe and an interactive Agent Skills prompt builder.
+- **[2026-11-26]** `feature` [**VASP Agent Skills (`vasp-semparser` & `vasp-viscomposer`)**](#agent-skills-experimental--recommended) are open source — drop-in `SKILL.md` bundles for Claude Code, Codex CLI, Antigravity, Pi, and Cursor that turn any paper PDF into print-ready PDF and native editable PPTX.
+- **[2026-11-26]** `release` [**VASP Code**](https://github.com/WTHH031230/VASP) & [**`VASP-data` Benchmarks**](https://huggingface.co/datasets/WTHH031230/VASP-data) are released — full SemParser + VisComposer codebase, 948 human-annotated figure bounding boxes, 100-figure completeness audit, and Visual Presentation & Author-Informed Key-Information Coverage benchmarks.
+
 ## Highlights
 
 - **Vision-Centric Anchoring:** Key scientific visual evidence anchors layout allocation, minimum display footprints, and adjacent claim placement on a template-free canvas (**94.3** Visual Presentation across 900 posters, **+6.2** over ResearchStudio; **#1** blind human ranking at **1.47** mean rank across 300 rankings).
