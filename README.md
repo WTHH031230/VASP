@@ -2,6 +2,7 @@
 
 # VASP: Visual-Anchored Agent for Scientific Poster Generation
 
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-1e3a8a?style=for-the-badge)](https://iclr.cc/)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.36048-b31b1b?style=for-the-badge&logo=arxiv)](https://arxiv.org/abs/2611.36048)
 [![Project Page](https://img.shields.io/badge/Project_Page-Interactive_Gallery-0f766e?style=for-the-badge)](https://wthh031230.github.io/VASP/)
 [![Dataset](https://img.shields.io/badge/HuggingFace-VASP--data-1d4ed8?style=for-the-badge&logo=huggingface)](https://huggingface.co/datasets/WTHH031230/VASP-data)
@@ -35,6 +36,7 @@
 
 ## News 🔥🔥🔥
 
+- **[2026-12-17]** `paper` **VASP has been accepted to [ICLR 2027](https://iclr.cc/)!** 🎉 Thanks to all reviewers and collaborators!
 - **[2026-11-30]** `paper` [**VASP is on arXiv (2611.36048)**](https://arxiv.org/abs/2611.36048) & [**Hugging Face Daily Papers**](https://huggingface.co/papers/2611.36048) — read the full paper, watch the launch film on HF Papers, or check out our Chinese walkthrough on [**Zhihu**](https://zhuanlan.zhihu.com/p/2110821794970182662).
 - **[2026-11-27]** `release` [**Interactive Project Page**](https://wthh031230.github.io/VASP/) & [**38s Launch Film**](https://wthh031230.github.io/VASP/#promo-video) are live — explore 6 multi-conference portrait & landscape posters with a live 2.5× optical loupe and an interactive Agent Skills prompt builder.
 - **[2026-11-26]** `feature` [**VASP Agent Skills (`vasp-semparser` & `vasp-viscomposer`)**](#agent-skills-experimental--recommended) are open source — drop-in `SKILL.md` bundles for Claude Code, Codex CLI, Antigravity, Pi, and Cursor that turn any paper PDF into print-ready PDF and native editable PPTX.
@@ -217,11 +219,11 @@ bash scripts/eval_benchmark.sh paperquiz --poster poster.png --qa-json o3_qa.jso
 ## Citation
 
 ```bibtex
-@article{wang2026vasp,
+@inproceedings{wang2027vasp,
   title         = {VASP: Visual-Anchored Agent for Scientific Poster Generation},
   author        = {Wang, Huihan and Chen, Jiatian and Li, Yiming and Zhang, Siyuan and Hong, Yanhui and Wang, Nan},
-  journal       = {arXiv preprint arXiv:2611.36048},
-  year          = {2026},
+  booktitle     = {International Conference on Learning Representations (ICLR)},
+  year          = {2027},
   eprint        = {2611.36048},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
